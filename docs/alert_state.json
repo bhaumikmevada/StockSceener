@@ -1,11 +1,11 @@
 {
-  "date": "2026-10-30",
+  "date": "2026-12-04",
   "swing_alerted": [
-    "ADANIPORTS.NS",
-    "DIVISLAB.NS",
-    "POWERGRID.NS",
     "INFY.NS",
-    "SUNPHARMA.NS"
+    "HINDUNILVR.NS",
+    "CIPLA.NS",
+    "UPL.NS",
+    "APOLLOHOSP.NS"
   ],
   "intraday_alerted": []
 }
