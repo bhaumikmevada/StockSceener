@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-17",
   "swing_alerted": [
-    "INFY.NS",
-    "HINDUNILVR.NS",
+    "INDUSINDBK.NS",
+    "LT.NS",
     "CIPLA.NS",
-    "UPL.NS",
-    "APOLLOHOSP.NS"
+    "APOLLOHOSP.NS",
+    "BAJAJFINSV.NS"
   ],
   "intraday_alerted": []
 }
