@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "swing_alerted": [
     "INDUSINDBK.NS",
     "LT.NS",
-    "CIPLA.NS",
-    "APOLLOHOSP.NS",
-    "BAJAJFINSV.NS"
+    "BAJAJFINSV.NS",
+    "HDFCLIFE.NS",
+    "COALINDIA.NS"
   ],
   "intraday_alerted": []
 }
