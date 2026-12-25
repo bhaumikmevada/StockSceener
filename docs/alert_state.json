@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "swing_alerted": [
     "INDUSINDBK.NS",
+    "GRASIM.NS",
     "TITAN.NS",
     "CIPLA.NS",
-    "HDFCBANK.NS",
-    "LT.NS"
+    "HDFCBANK.NS"
   ],
   "intraday_alerted": []
 }
